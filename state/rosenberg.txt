@@ -18,18 +18,3 @@ Etage
 Fläche
 Pauschalmietpreis
 Verfügbarkeit
-
-Bezeichnung
-Stellplatzart
-Pauschalmietpreis
-Verfügbarkeit
-TG2-1.002
-Tiefgarage
-75,00 €
-Verfügbar 01.04.2027
-Jetzt bewerben
-TG2-1.003
-Tiefgarage
-75,00 €
-Verfügbar 01.04.2027
-Jetzt bewerben
